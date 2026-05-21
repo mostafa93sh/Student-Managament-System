@@ -1,0 +1,46 @@
+{
+  "app": {
+    "title": "نظام إدارة الطلاب",
+    "login": "تسجيل الدخول",
+    "logout": "تسجيل الخروج",
+    "dashboard": "لوحة التحكم",
+    "addStudent": "إضافة طالب",
+    "editStudent": "تعديل الطالب",
+    "deleteStudent": "حذف الطالب",
+    "confirmDelete": "هل أنت متأكد من حذف هذا الطالب؟",
+    "cancel": "إلغاء",
+    "confirm": "تأكيد",
+    "save": "حفظ",
+    "update": "تحديث",
+    "search": "بحث عن طلاب...",
+    "noStudents": "لا يوجد طلاب",
+    "loading": "جارٍ التحميل...",
+    "error": "حدث خطأ",
+    "welcome": "مرحباً",
+    "switchLang": "English"
+  },
+  "student": {
+    "firstName": "الاسم الأول",
+    "lastName": "الاسم الأخير",
+    "email": "البريد الإلكتروني",
+    "dateOfBirth": "تاريخ الميلاد",
+    "class": "الفصل",
+    "grade": "الدرجة",
+    "actions": "الإجراءات",
+    "editGrade": "تعديل الدرجة"
+  },
+  "auth": {
+    "email": "البريد الإلكتروني",
+    "password": "كلمة المرور",
+    "loginBtn": "تسجيل الدخول",
+    "registerBtn": "إنشاء حساب",
+    "invalidCredentials": "البريد الإلكتروني أو كلمة المرور غير صحيحة",
+    "sessionExpired": "انتهت الجلسة، يرجى تسجيل الدخول مرة أخرى",
+    "noAccount": "ليس لديك حساب؟",
+    "hasAccount": "لديك حساب بالفعل؟",
+    "register": "تسجيل",
+    "name": "الاسم",
+    "nameRequired": "الاسم مطلوب",
+    "registerSuccess": "تم إنشاء الحساب بنجاح"
+  }
+}
